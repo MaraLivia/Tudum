@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="imagens/logo.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="imagens/logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imagens/logo.png">
+
+  <title>Tudum - Histórico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body class="pag-galeria">
+
+  <header>
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-movie"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" /><path d="M8 4l0 16" /><path d="M16 4l0 16" /><path d="M4 8l4 0" /><path d="M4 16l4 0" /><path d="M4 12l16 0" /><path d="M16 8l4 0" /><path d="M16 16l4 0" /></svg>
+      <span>Tudum</span>
+    </div>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house preview-icon"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Início
+          </a>
+        </li>
+        <li>
+          <a href="galeria.html" class="ativo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clapperboard preview-icon"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg>
+            Galeria
+          </a>
+        </li>
+        <li>
+          <a href="sobre.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Sobre
+          </a>
+        </li>
+        <li>
+          <a href="curiosidades.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-popcorn preview-icon"><path d="M18 8a2 2 0 0 0 0-4 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0 0 4"/><path d="M10 22 9 8"/><path d="m14 22 1-14"/><path d="M20 8c.5 0 .9.4.8 1l-2.6 12c-.1.5-.7 1-1.2 1H7c-.6 0-1.1-.4-1.2-1L3.2 9c-.1-.6.3-1 .8-1Z"/></svg>
+            Curiosidades
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="conteudo">
+    <main>
+      <section id="cabecalho">
+        <h1>Catálogo</h1>
+        <p>Encontre suas próximas histórias favoritas entre diferentes produções e continua assistindo.</p>
+
+        <form class="busca" action="#" method="get">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <input type="search" name="busca" placeholder="Buscar por título, gênero ou ano..." aria-label="Buscar por título, gênero ou ano">
+          <button type="submit">Buscar</button>
+        </form>
+      </section>
+
+      <section id="meus-fav">
+        <div class="titulo-secao">
+          <h2>Meus Favoritos</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart preview-icon"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+        </div>
+
+        <ul class="cartoes">
+          <li class="cartao">
+            <img src="imagens/heartstopper.webp" alt="Banner da Série Heartstopper">
+            <div class="info">
+              <p class="titulo-serie">Heartstopper</p>
+              <p class="temp">3 temporadas</p>
+              <p class="ano">2022</p>
+              <p class="nota">8,5</p>
+            </div>
+          </li>
+          <li class="cartao" id="destaque">
+            <span class="etiqueta-novidade">Novidade</span>
+            <img src="imagens/wednesday.jpg" alt="Banner da Série Wednesday">
+            <div class="info">
+              <p class="titulo-serie">Wednesday</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2022</p>
+              <p class="nota">8,0</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/warrior-nun.jpg" alt="Banner da Série Warrior Nun">
+            <div class="info">
+              <p class="titulo-serie">Warrior Nun</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2020</p>
+              <p class="nota">7,0</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/arcane.jpg" alt="Banner da Série Arcane">
+            <div class="info">
+              <p class="titulo-serie">Arcane</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2021</p>
+              <p class="nota">9,0</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/mae-so-tem-duas.webp" alt="Banner da Série Mãe Só Tem Duas">
+            <div class="info">
+              <p class="titulo-serie">Mãe Só Tem Duas</p>
+              <p class="temp">3 temporadas</p>
+              <p class="ano">2021</p>
+              <p class="nota">7,2</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="historico">
+        <div class="titulo-secao">
+          <h2>Continuar Assistindo</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play preview-icon"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>
+        </div>
+
+        <ul class="cartoes">
+          <li class="cartao">
+            <img src="imagens/kakegurui.webp" alt="Banner da Série Kakegurui: Bet">
+            <div class="info">
+              <p class="titulo-serie">Kakegurui: Bet</p>
+              <p class="temp">1 temporada</p>
+              <p class="ano">2025</p>
+              <p class="nota">6,8</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/rebelde.png" alt="Banner da Série Rebelde">
+            <div class="info">
+              <p class="titulo-serie">Rebelde</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2022</p>
+              <p class="nota">6,5</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/supergirl.jpg" alt="Banner da Série Supergirl">
+            <div class="info">
+              <p class="titulo-serie">Supergirl</p>
+              <p class="temp">6 temporadas</p>
+              <p class="ano">2015</p>
+              <p class="nota">6,2</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/hometown.jpg" alt="Banner da Série Hometown Romance">
+            <div class="info">
+              <p class="titulo-serie">Hometown Romance</p>
+              <p class="temp">8 episódios</p>
+              <p class="ano">2026</p>
+              <p class="nota">8,4</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/avatar.jpg" alt="Banner da Série Avatar: O Último Mestre do Ar">
+            <div class="info">
+              <p class="titulo-serie">Avatar: O Último Mestre do Ar</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2024</p>
+              <p class="nota">7,1</p>
+            </div>
+          </li>
+        
+          <li class="cartao">
+            <img src="imagens/sweet-home.jpg" alt="Banner da Série Sweet Home">
+            <div class="info">
+              <p class="titulo-serie">Sweet Home</p>
+              <p class="temp">3 temporadas</p>
+              <p class="ano">2020</p>
+              <p class="nota">7,2</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/demon-slayer.jpg" alt="Banner da Série Demon Slayer: Kimetsu no Yaiba">
+            <div class="info">
+              <p class="titulo-serie">Demon Slayer: Kimetsu no Yaiba</p>
+              <p class="temp">4 temporadas</p>
+              <p class="ano">2019</p>
+              <p class="nota">8,5</p>
+            </div>
+          </li>
+          <li class="cartao" id="destaque">
+            <span class="etiqueta-novidade">Novidade</span>
+            <img src="imagens/the-body.webp" alt="Banner da Série The Body">
+            <div class="info">
+              <p class="titulo-serie">The Body</p>
+              <p class="temp">1 temporada</p>
+              <p class="ano">2026</p>
+              <p class="nota">7,3</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/all-of-us-are-dead.webp" alt="Banner da Série All of Us Are Dead">
+            <div class="info">
+              <p class="titulo-serie">All of Us Are Dead</p>
+              <p class="temp">1 temporada</p>
+              <p class="ano">2022</p>
+              <p class="nota">7,6</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/cidade-invisivel.webp" alt="Banner da Série Cidade Invisível">
+            <div class="info">
+              <p class="titulo-serie">Cidade Invisível</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2021</p>
+              <p class="nota">7,1</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="avaliacoes-feitas">
+        <div class="titulo-secao">
+          <h2>Minhas Avaliações</h2>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+
+        <div id="caixa-estilizacao">
+          <div class="caixas-avaliacoes">
+              <div class="caixa-avaliacao" id="card-avaliacao-1">
+              <h3>Mãe Só Tem Duas</h3>
+              <p class="nota-avaliacao">★ Nota: 4,8/5</p>
+              <p class="feedback">
+                Uma comédia dramática divertida que aborda família,
+                maternidade e relacionamentos. A convivência inesperada
+                entre as personagens rende situações engraçadas e momentos emocionantes.
+              </p>
+            </div>
+
+            
+            <div class="caixa-avaliacao" id="card-avaliacao-2">
+              <h3>Supergirl</h3>
+              <p class="nota-avaliacao">★ Nota: 5/5</p>
+              <p class="feedback">
+                Uma história inspiradora sobre heroísmo, esperança e coragem. 
+                Kara conquista o público ao mostrar que sua maior força 
+                não está apenas em seus poderes, mas também em seus valores.
+              </p>
+            </div>
+            <div class="caixa-avaliacao" id="card-avaliacao-3">
+              <h3>Wednesday</h3>
+              <p class="nota-avaliacao">★ Nota: 4,5/5</p>
+              <p class="feedback">
+                Uma série envolvente, com mistérios interessantes, 
+                humor sombrio e personagens cativantes. Seu universo e sua 
+                identidade visual tornam a história ainda mais especial.
+              </p>
+            </div>
+          </div>
+
+          <div id="opcoes">
+            <div class="opcoes-cores">
+              <label for="fundo-avaliacao">Cor de fundo:</label>
+              <select id="fundo-avaliacao">
+                <option value="#ce3d3d" selected>Padrão</option>
+                <option value="#d97706">Laranja</option>
+                <option value="#1d4ed8">Azul</option>
+                <option value="#6d28d9">Roxo</option>
+              </select>
+            </div>
+            <div class="acoes-card">
+                <button type="button" id="btn-destacar">Destacar</button>
+                <button type="button" id="btn-restaurar">Restaurar</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Projeto de Autoria Web - Tudum</p>
+      <p>Alunos(as): Layla Beatriz, Mara Lívia, Maria Letícia, Miguel Medeiros.</p>
+    </footer>
+  </div>
+
+</body>
+</html>

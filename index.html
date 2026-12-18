@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="imagens/logo.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="imagens/logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imagens/logo.png">
+
+  <title>Tudum - Início</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-movie"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M4 6a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" /><path d="M8 4l0 16" /><path d="M16 4l0 16" /><path d="M4 8l4 0" /><path d="M4 16l4 0" /><path d="M4 12l16 0" /><path d="M16 8l4 0" /><path d="M16 16l4 0" /></svg>
+      <span>Tudum</span>
+    </div>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html" class="ativo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house preview-icon"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            Início
+          </a>
+        </li>
+        <li>
+          <a href="galeria.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clapperboard preview-icon"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg>
+            Galeria
+          </a>
+        </li>
+        <li>
+          <a href="sobre.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info preview-icon"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            Sobre
+          </a>
+        </li>
+        <li>
+          <a href="curiosidades.html">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-popcorn preview-icon"><path d="M18 8a2 2 0 0 0 0-4 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0-4 0 2 2 0 0 0 0 4"/><path d="M10 22 9 8"/><path d="m14 22 1-14"/><path d="M20 8c.5 0 .9.4.8 1l-2.6 12c-.1.5-.7 1-1.2 1H7c-.6 0-1.1-.4-1.2-1L3.2 9c-.1-.6.3-1 .8-1Z"/></svg>
+            Curiosidades
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="conteudo">
+    <main>
+      <section id="boas-vindas">
+        <h1>Bem-vindo ao Tudum</h1>
+        <p>Histórias incríveis, personagens marcantes e universos esperando por você.</p>
+
+        <form class="busca" action="#" method="get">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <input type="search" name="busca" placeholder="Buscar por título, gênero ou ano..." aria-label="Buscar por título, gênero ou ano">
+          <button type="submit">Buscar</button>
+        </form>
+      </section>
+
+      <section id="para-voce">
+        <h2>Para você</h2>
+        <ul class="cartoes">
+          <li class="cartao" id="destaque">
+            <span class="etiqueta-novidade">Novidade</span>
+            <img src="imagens/lucifer.jpg" alt="Banner da Série Lúcifer">
+            <div class="info">
+              <p class="titulo-serie">Lúcifer</p>
+              <p class="temp">6 temporadas</p>
+              <p class="ano">2016</p>
+              <p class="nota">8,0</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/la-casa-de-papel.webp" alt="Banner da Série La Casa de Papel">
+            <div class="info">
+              <p class="titulo-serie">La Casa de Papel</p>
+              <p class="temp">3 temporadas</p>
+              <p class="ano">2017</p>
+              <p class="nota">8,2</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/you.webp" alt="Banner da Série Você">
+            <div class="info">
+              <p class="titulo-serie">Você</p>
+              <p class="temp">5 temporadas</p>
+              <p class="ano">2018</p>
+              <p class="nota">7,6</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/xo-kitty.webp" alt="Banner da Série XO, Kitty">
+            <div class="info">
+              <p class="titulo-serie">Com Carinho, Kitty</p>
+              <p class="temp">3 temporadas</p>
+              <p class="ano">2023</p>
+              <p class="nota">6,6</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/one-piece.jpg" alt="Banner da Série One Piece">
+            <div class="info">
+              <p class="titulo-serie">One Piece</p>
+              <p class="temp">21 temporadas</p>
+              <p class="ano">1999</p>
+              <p class="nota">9,0</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="fantasia">
+        <h2>Fantasia</h2>
+        <ul class="cartoes">
+          <li class="cartao">
+            <img src="imagens/flash.webp" alt="Banner da Série The Flash">
+            <div class="info">
+              <p class="titulo-serie">The Flash</p>
+              <p class="temp">9 temporadas</p>
+              <p class="ano">2014</p>
+              <p class="nota">7,4</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/cacadores-de-demonios.webp" alt="Banner de Série Caçadores de Demônios">
+            <div class="info">
+              <p class="titulo-serie">Caçadores de Demônios</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2020</p>
+              <p class="nota">8,0</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/alquimia-das-almas.webp" alt="Banner de Série Alquimia das Almas">
+            <div class="info">
+              <p class="titulo-serie">Alquimia das Almas</p>
+              <p class="temp">2 temporadas</p>
+              <p class="ano">2022</p>
+              <p class="nota">8,7</p>
+            </div>
+          </li>
+          <li class="cartao" id="destaque">
+            <span class="etiqueta-novidade">Novidade</span>
+            <img src="imagens/diarios-de-um-vampiro.jpg" alt="Banner de Série The Vampire Diaries">
+            <div class="info">
+              <p class="titulo-serie">The Vampire Diaries</p>
+              <p class="temp">8 temporadas</p>
+              <p class="ano">2009</p>
+              <p class="nota">7,7</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/chica-vampiro.jpg" alt="Banner de Série Chica Vampiro">
+            <div class="info">
+              <p class="titulo-serie">Chica Vampiro</p>
+              <p class="temp">120 episódios</p>
+              <p class="ano">2013</p>
+              <p class="nota">5,5</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="ficcao-cientifica">
+        <h2>Ficção Científica</h2>
+        <ul class="cartoes">
+          <li class="cartao">
+            <img src="imagens/stranger-things.jpg" alt="Banner de Série Stranger Things">
+            <div class="info">
+              <p class="titulo-serie">Stranger Things</p>
+              <p class="temp">5 temporadas</p>
+              <p class="ano">2016</p>
+              <p class="nota">8,6</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/titas.jpg" alt="Banner de Série Titãs">
+            <div class="info">
+              <p class="titulo-serie">Titãs</p>
+              <p class="temp">4 temporadas</p>
+              <p class="ano">2018</p>
+              <p class="nota">7,4</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/black-mirror.jpg" alt="Banner de Série Black Mirror">
+            <div class="info">
+              <p class="titulo-serie">Black Mirror</p>
+              <p class="temp">7 temporadas</p>
+              <p class="ano">2011</p>
+              <p class="nota">8,7</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/parasyte.jpg" alt="Banner de Série Parasyte: The Grey">
+            <div class="info">
+              <p class="titulo-serie">Parasyte: The Grey</p>
+              <p class="temp">1 temporada</p>
+              <p class="ano">2024</p>
+              <p class="nota">7,1</p>
+            </div>
+          </li>
+          <li class="cartao">
+            <img src="imagens/rick-and-morty.jpg" alt="Banner de Série Rick and Morty">
+            <div class="info">
+              <p class="titulo-serie">Rick and Morty</p>
+              <p class="temp">9 temporadas</p>
+              <p class="ano">2023</p>
+              <p class="nota">9,0</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Projeto de Autoria Web - Tudum</p>
+      <p>Alunos(as): Layla Beatriz, Mara Lívia, Maria Letícia, Miguel Medeiros.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
